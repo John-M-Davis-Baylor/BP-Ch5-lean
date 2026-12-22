@@ -13,7 +13,7 @@ maxSynthPendingDepth = 3
 # Chapter 4 in BP-Ch4-lean. Chapter 5 builds on all three.
 [[require]]
 name = "BPCh4"
-git = "https://github.com/texasautiger/BP-Ch4-lean.git"
+git = "https://github.com/John-M-Davis-Baylor/BP-Ch4-lean.git"
 rev = "e012bdf0b429c40439b1796125e53dd61930fbab"
 
 [[lean_lib]]

@@ -9,10 +9,10 @@
     year: 2026
     status: in-review
     paper_url: "https://link.springer.com/book/10.1007/978-1-4612-0201-1"
-    repo_url: "https://github.com/texasautiger/BP-Ch5-lean"
+    repo_url: "https://github.com/John-M-Davis-Baylor/BP-Ch5-lean"
     commit: "b34587cd312b3e6b58951ba567f6a9f5098296e3"
-    blueprint_url: "https://texasautiger.github.io/BP-Ch5-lean/blueprint/"
-    docs_url: "https://texasautiger.github.io/BP-Ch5-lean/docs/"
+    blueprint_url: "https://john-m-davis-baylor.github.io/BP-Ch5-lean/blueprint/"
+    docs_url: "https://john-m-davis-baylor.github.io/BP-Ch5-lean/docs/"
     doi: "10.1007/978-1-4612-0201-1"
     code_license: "Apache-2.0"
     text_license: "CC-BY-4.0"
